@@ -88,6 +88,7 @@ class Bird:
 class Beam:
     """
     こうかとんが放つビームに関するクラス
+    Bird の位置を基準に右方向へ飛ぶ小さな弾。
     """
     def __init__(self, bird:"Bird"):
         """
